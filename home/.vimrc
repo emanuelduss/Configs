@@ -135,6 +135,13 @@ nnoremap <C-h> <C-w>h
 " Remappings
 vnoremap <C-c> :w !xclip -selection clipboard<CR><CR>:echo "Copied selection to system clipboard."<CR>
 
+" Indentation with Tab
+nnoremap <Tab> >>
+nnoremap <S-Tab> <<
+vnoremap <Tab> >gv   " keep it selected in visual mode
+vnoremap <S-Tab> <gv
+inoremap <S-Tab> <C-d> " insert mode
+
 " Custom Leader Vim Commands
 nnoremap <leader>l :setlocal list!<CR>:setlocal list?<CR>
 nnoremap <leader>n :setlocal number!<CR>:setlocal number?<CR>
